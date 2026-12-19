@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zesty AES Decode</string>
+    <string name="hint_input">Paste hex (spaces ok) or base64…</string>
+    <string name="key_label">Key (hex)</string>
+    <string name="iv_label">IV (hex)</string>
+    <string name="decode">DECODE</string>
+    <string name="open_file">Open file</string>
+    <string name="paste">Paste</string>
+    <string name="clear">Clear</string>
+    <string name="copy">Copy</string>
+    <string name="save">Save JSON</string>
+    <string name="verbose">Verbose hints</string>
+    <string name="year_window">Year window</string>
+    <string name="output">OUTPUT</string>
+    <string name="input_title">HEX / BASE64 INPUT</string>
+    <string name="default_key">343e213f444d462a34552b3a54242e34</string>
+    <string name="default_iv">747275312a654e217449432e627d6a7e</string>
+</resources>
